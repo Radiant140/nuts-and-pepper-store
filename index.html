@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuts & Pepper | Gourmet Ghee-Roasted Cashews — Bengaluru</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-neutral-950 text-white min-h-screen pb-28 flex flex-col items-center select-none">
+
+  <!-- Top Announcement Strip -->
+  <div class="w-full bg-amber-500 text-black text-center text-[11px] font-extrabold py-1.5 px-3 tracking-wide">
+    ⚡ SAME-DAY DELIVERY ACROSS BENGALURU • FREE DELIVERY ON ORDERS ABOVE ₹399
+  </div>
+
+  <!-- Header -->
+  <header class="text-center mt-5 mb-3 px-4 w-full max-w-4xl">
+    <div class="inline-flex items-center gap-1.5 bg-neutral-900 border border-amber-500/30 text-[11px] font-semibold px-3 py-1 rounded-full text-amber-300 mb-2">
+      <span>🌿</span>
+      <span>100% Pure Desi Ghee • Zero Palm Oil • FSSAI Certified</span>
+    </div>
+    <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-amber-400">NUTS &amp; PEPPER</h1>
+    <p class="text-xs sm:text-sm text-neutral-400 mt-1">Small-Batch Slow-Roasted Whole Cashews • Bengaluru</p>
+    <div class="mt-2 text-xs text-neutral-300">
+      📞 Support &amp; Corporate Orders: <a href="tel:+917676125219" class="text-amber-400 hover:underline font-bold">+91 7676125219</a>
+    </div>
+  </header>
+
+  <!-- Main Content Grid -->
+  <main class="w-full max-w-4xl px-4 grid grid-cols-1 lg:grid-cols-12 gap-6 mt-3 items-start">
+
+    <!-- Product Catalog (Left/Center 8 Cols) -->
+    <div class="lg:col-span-8 space-y-5">
+
+      <!-- PACK 1: 55g -->
+      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
+        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-900">
+          <div>
+            <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹30 • In Stock</span>
+            <h2 class="font-extrabold text-base text-white mt-1">55g — Trial / Pocket Pack</h2>
+          </div>
+          <div class="text-right">
+            <span class="text-neutral-500 text-xs line-through block">MRP ₹129</span>
+            <span class="text-amber-400 font-black text-xl block">₹99</span>
+          </div>
+        </div>
+        <div class="bg-neutral-950 p-4 border-b border-neutral-800">
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="flex flex-col items-center">
+              <img src="5DC8C6FC-C4C2-40E2-860E-FB7E58F41773.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
+              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <img src="899DBE91-1969-46AC-A4B1-A3E77465AA91.png" alt="Peri-Peri" class="h-40 w-auto object-contain rounded-xl">
+              <span class="text-xs text-amber-400 mt-2 font-semibold">🌶️ Peri-Peri</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+            <div>
+              <p class="text-xs font-bold text-white">🧂 Salted Black Pepper (55g)</p>
+              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Fresh Cracked Pepper</p>
+            </div>
+            <div id="btn-box-pepper_55g">
+              <button onclick="changeQty('pepper_55g', 'Salted Pepper 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+            <div>
+              <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (55g)</p>
+              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Bold Tangy Spice</p>
+            </div>
+            <div id="btn-box-periperi_55g">
+              <button onclick="changeQty('periperi_55g', 'Peri-Peri 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PACK 2: 110g -->
+      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
+        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-900">
+          <div>
+            <span class="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹50 • Bestseller</span>
+            <h2 class="font-extrabold text-base text-white mt-1">110g — Standard Munch Pack</h2>
+          </div>
+          <div class="text-right">
+            <span class="text-neutral-500 text-xs line-through block">MRP ₹249</span>
+            <span class="text-amber-400 font-black text-xl block">₹199</span>
+          </div>
+        </div>
+        <div class="bg-neutral-950 p-4 border-b border-neutral-800">
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="flex flex-col items-center">
+              <img src="5DC8C6FC-C4C2-40E2-860E-FB7E58F41773.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
+              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <img src="899DBE91-1969-46AC-A4B1-A3E77465AA91.png" alt="Peri-Peri" class="h-40 w-auto object-contain rounded-xl">
+              <span class="text-xs text-amber-400 mt-2 font-semibold">🌶️ Peri-Peri</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+            <div>
+              <p class="text-xs font-bold text-white">🧂 Salted Black Pepper (110g)</p>
+              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Fresh Cracked Pepper</p>
+            </div>
+            <div id="btn-box-pepper_110g">
+              <button onclick="changeQty('pepper_110g', 'Salted Pepper 110g', 199, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+            <div>
+              <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (110g)</p>
+              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Bold Tangy Spice</p>
+            </div>
+            <div id="btn-box-periperi_110g">
+              <button onclick="changeQty('periperi_110g', 'Peri-Peri 110g', 199, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PACK 3: 230g -->
+      <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
+        <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-900">
+          <div>
+            <span class="bg-green-500/20 text-green-300 border border-green-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Save ₹100 • Free Delivery</span>
+            <h2 class="font-extrabold text-base text-white mt-1">230g — Medium Sharing Pack</h2>
+          </div>
+          <div class="text-right">
+            <span class="text-neutral-500 text-xs line-through block">MRP ₹499</span>
+            <span class="text-amber-400 font-black text-xl block">₹399</span>
+          </div>
+        </div>
+        <div class="bg-neutral-950 p-4 border-b border-neutral-800">
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="flex flex-col items-center">
+              <img src="5DC8C6FC-C4C2-40E2-860E-FB7E58F41773.png" alt="Salted Pepper" class="h-40 w-auto object-contain rounded-xl">
+              <span class="text-xs text-neutral-300 mt-2 font-semibold">🧂 Salted Pepper</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <img src="899DBE91-1969-46AC-A4B1-A3E77465AA91.png" alt="Peri-Peri" class="h-40 w-auto object-contain rounded-xl">
+              <span class="text-xs text-amber-400 mt-2 font-semibold">🌶️ Peri-Peri</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+            <div>
+              <p class="text-xs font-bold text-white">🧂 Salted Black Pepper (230g)</p>
+              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Fresh Cracked Pepper</p>
+            </div>
+            <div id="btn-box-pepper_230g">
+              <button onclick="changeQty('pepper_230g', 'Salted Pepper 230g', 399, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+            <div>
+              <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (230g)</p>
+              <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Bold Tangy Spice</p>
+            </div>
+            <div id="btn-box-periperi_230g">
+              <button onclick="changeQty('periperi_230g', 'Peri-Peri 230g', 399, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coming Soon Packs (360g & 650g) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="border border-neutral-800/80 bg-neutral-900/40 rounded-2xl p-3.5 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <img src="5DC8C6FC-C4C2-40E2-860E-FB7E58F41773.png" alt="360g Pack" class="h-12 w-auto object-contain rounded-lg opacity-80">
+            <div>
+              <span class="text-[10px] text-neutral-400 uppercase font-bold">Next Batch</span>
+              <h3 class="font-bold text-sm text-neutral-300">360g Family Pack</h3>
+              <p class="text-xs text-neutral-500">₹599 (MRP ₹799)</p>
+            </div>
+          </div>
+          <span class="text-[10px] font-bold text-amber-400/80 border border-amber-500/30 px-2.5 py-1 rounded-lg">Coming Soon</span>
+        </div>
+        <div class="border border-neutral-800/80 bg-neutral-900/40 rounded-2xl p-3.5 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <img src="899DBE91-1969-46AC-A4B1-A3E77465AA91.png" alt="650g Pack" class="h-12 w-auto object-contain rounded-lg opacity-80">
+            <div>
+              <span class="text-[10px] text-neutral-400 uppercase font-bold">Next Batch</span>
+              <h3 class="font-bold text-sm text-neutral-300">650g Gifting Pack</h3>
+              <p class="text-xs text-neutral-500">₹999 (MRP ₹1399)</p>
+            </div>
+          </div>
+          <span class="text-[10px] font-bold text-amber-400/80 border border-amber-500/30 px-2.5 py-1 rounded-lg">Coming Soon</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Sidebar (4 Cols): Delivery Info & Brand Trust -->
+    <aside class="lg:col-span-4 space-y-4">
+      <div class="border border-neutral-800 bg-neutral-900/60 p-4 rounded-2xl space-y-3">
+        <h3 class="text-amber-400 font-bold text-xs tracking-wider uppercase border-b border-neutral-800 pb-2">🚚 Same-Day Bengaluru Delivery</h3>
+        <ul class="space-y-2 text-xs text-neutral-300">
+          <li>⚡ <strong>Same-Day Dispatch:</strong> Orders placed before 7:00 PM are delivered the same day across Bengaluru.</li>
+          <li>🎁 <strong>Free Delivery:</strong> Automatically unlocked on orders of <strong>₹399 or more</strong> (₹30 flat delivery fee below ₹399).</li>
+          <li>📦 <strong>Freshly Sealed:</strong> Packed airtight in food-grade pouches for maximum crunch.</li>
+        </ul>
+      </div>
+
+      <div class="border border-neutral-800 bg-neutral-900/60 p-4 rounded-2xl space-y-2.5">
+        <h3 class="text-amber-400 font-bold text-xs tracking-wider uppercase border-b border-neutral-800 pb-2">🌱 Why Nuts &amp; Pepper?</h3>
+        <p class="text-xs text-neutral-300">🥛 <strong>Pure Desi Ghee Roasted:</strong> Never fried in palm oil or cheap refined oils.</p>
+        <p class="text-xs text-neutral-300">🥜 <strong>Hand-Sorted Whole Cashews:</strong> Plump, crunchy whole kernels in every pouch.</p>
+        <p class="text-xs text-neutral-300">🛡️ <strong>FSSAI Licensed:</strong> Lic. No. <code>21226189000932</code></p>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Sticky Bottom Cart Bar -->
+  <div id="cartBar" class="hidden fixed bottom-0 inset-x-0 bg-neutral-900/95 border-t border-amber-500/40 backdrop-blur-md p-3 z-40 shadow-2xl">
+    <div class="max-w-lg mx-auto flex items-center justify-between gap-3">
+      <div>
+        <span id="cartCountText" class="text-xs text-amber-300 font-semibold block">0 Packets Selected</span>
+        <span id="cartTotalText" class="text-lg font-black text-white">₹0</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="clearCart()" class="px-3 py-2 rounded-xl bg-neutral-800 text-neutral-400 hover:text-white text-xs">
+          Clear
+        </button>
+        <button type="button" onclick="openCheckoutModal()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold text-xs shadow-md transition">
+          Checkout &amp; Address 👉
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout, Delivery Address & Online Payment Modal -->
+  <div id="checkoutModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex items-end sm:items-center justify-center p-3 z-50 overflow-y-auto">
+    <div class="bg-neutral-900 border-2 border-amber-500 rounded-3xl p-5 w-full max-w-md shadow-2xl my-auto">
+
+      <!-- Step 1: Address & Order Summary -->
+      <div id="stepAddress">
+        <div class="flex items-center justify-between border-b border-neutral-800 pb-2.5 mb-3">
+          <h3 class="text-base font-black text-amber-400">📍 Delivery Details</h3>
+          <button type="button" onclick="closeModal()" class="text-neutral-400 hover:text-white text-xs">✕ Close</button>
+        </div>
+
+        <!-- Order Summary Box -->
+        <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-3 mb-3 text-xs space-y-1">
+          <div id="selectedItemsList" class="space-y-1 text-neutral-200 max-h-24 overflow-y-auto"></div>
+          <div class="flex justify-between text-neutral-400 pt-1.5 border-t border-neutral-800">
+            <span>Same-Day Delivery Fee</span>
+            <span id="deliveryFeeText" class="font-semibold text-white">₹30</span>
+          </div>
+          <div class="flex justify-between text-sm font-black text-amber-400 pt-1">
+            <span>Grand Total</span>
+            <span id="grandTotalText">₹0</span>
+          </div>
+        </div>
+
+        <!-- Customer Address Form -->
+        <form id="deliveryForm" onsubmit="proceedToPayment(event)" class="space-y-2.5 text-xs">
+          <div>
+            <label class="block text-neutral-400 mb-1">Full Name *</label>
+            <input type="text" id="custName" required placeholder="e.g., Rahul Sharma" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-neutral-400 mb-1">Mobile Number *</label>
+              <input type="tel" id="custPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
+            </div>
+            <div>
+              <label class="block text-neutral-400 mb-1">Bengaluru Pin Code *</label>
+              <input type="tel" id="custPincode" required pattern="560[0-9]{3}" maxlength="6" placeholder="560045" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
+            </div>
+          </div>
+          <div>
+            <label class="block text-neutral-400 mb-1">Complete Delivery Address (Flat / Street / Landmark) *</label>
+            <textarea id="custAddress" required rows="2" placeholder="House/Flat No., Building, Area, Landmark in Bengaluru" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3 mt-1 bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold rounded-xl text-sm shadow-md transition">
+            Proceed to Online Payment 👉
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 2: UPI Payment Screen -->
+      <div id="stepPayment" class="hidden text-center">
+        <div class="bg-green-500/15 border border-green-500/40 text-green-300 text-xs font-bold px-3 py-2 rounded-xl mb-3">
+          ✅ Delivery Details Saved • Order <span id="orderRefBadge">#NP-0000</span>
+        </div>
+
+        <p class="text-xs text-neutral-400 uppercase tracking-widest">Amount Payable</p>
+        <p id="finalPayAmount" class="text-3xl font-black text-amber-400 my-2">₹0</p>
+        <p class="text-[11px] text-neutral-400 mb-4">Complete UPI payment to confirm same-day dispatch from KG Halli, Bengaluru.</p>
+
+        <!-- Direct UPI Intent Launchers -->
+        <div class="space-y-2.5">
+          <a id="upiPayLink" href="#" onclick="logOrderEvent('Clicked UPI App Pay')" class="block w-full py-3.5 bg-amber-500 hover:bg-amber-400 text-black font-extrabold rounded-xl text-sm shadow-md transition active:scale-95">
+            💳 Pay Now via GPay / PhonePe / Paytm
+          </a>
+        </div>
+
+        <!-- Copy UPI ID Fallback -->
+        <div class="mt-4 bg-neutral-950 border border-neutral-800 rounded-xl p-3 text-left">
+          <p class="text-[10px] text-neutral-400 uppercase font-bold mb-1">Or Pay Directly to UPI ID:</p>
+          <div class="flex items-center justify-between gap-2">
+            <code id="displayUpiId" class="text-xs text-amber-300 font-bold select-all">yourupiid@okaxis</code>
+            <button type="button" onclick="copyUpiId()" id="copyBtn" class="bg-neutral-800 hover:bg-neutral-700 text-white text-[11px] font-semibold px-2.5 py-1 rounded-lg">
+              Copy UPI
+            </button>
+          </div>
+          <p class="text-[10px] text-neutral-500 mt-1">Add Order ID <strong id="noteRefText" class="text-neutral-300">#NP-0000</strong> in payment remarks.</p>
+        </div>
+
+        <button type="button" onclick="confirmPaymentDone()" class="w-full mt-4 py-3 bg-green-600 hover:bg-green-500 text-white font-extrabold rounded-xl text-xs shadow transition">
+          ✓ I Have Completed the Payment
+        </button>
+
+        <button type="button" onclick="backToAddress()" class="w-full mt-2 py-1.5 text-neutral-400 text-xs hover:text-white">
+          👈 Edit Address
+        </button>
+      </div>
+
+      <!-- Step 3: Confirmation Screen -->
+      <div id="stepConfirmed" class="hidden text-center py-4">
+        <div class="text-4xl mb-2">🎉</div>
+        <h3 class="text-lg font-black text-amber-400">Order Received!</h3>
+        <p class="text-xs text-neutral-300 mt-1">Order ID: <strong id="confirmedOrderId" class="text-white">#NP-0000</strong></p>
+        <p class="text-xs text-neutral-400 mt-2 leading-relaxed">
+          Thank you! Once your UPI payment is verified, your fresh <strong>Nuts &amp; Pepper</strong> packs will be dispatched for <strong>same-day delivery</strong> to your Bengaluru address.
+        </p>
+        <button type="button" onclick="finishAndReset()" class="w-full mt-5 py-3 bg-amber-500 text-black font-extrabold rounded-xl text-xs">
+          Done
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center text-neutral-500 text-xs mt-12 pt-4 border-t border-neutral-900 w-full max-w-4xl px-4">
+    <p class="font-semibold text-neutral-400">RADIANT ENTERPRISES • KG Halli, Bengaluru – 560045</p>
+    <p class="mt-1">FSSAI Lic. No.: 21226189000932 • GSTIN: 29BQAPP7402C2Z1</p>
+  </footer>
+
+  <script>
+    // ==========================================
+    // 1. UPDATE THESE 3 SETTINGS BEFORE GOING LIVE
+    // ==========================================
+    const MERCHANT_UPI_ID = "yourupiid@okaxis";
+    const MERCHANT_NAME = "RADIANT ENTERPRISES";
+    const ADMIN_WEBHOOK_URL = "PASTE_YOUR_GOOGLE_SCRIPT_URL_HERE";
+
+    document.getElementById("displayUpiId").innerText = MERCHANT_UPI_ID;
+
+    const cart = {};
+    let currentOrderId = "";
+    let currentGrandTotal = 0;
+
+    function updateButtonUI(key, title, price) {
+      const box = document.getElementById("btn-box-" + key);
+      if (!box) return;
+      const qty = cart[key] ? cart[key].qty : 0;
+      if (qty === 0) {
+        box.innerHTML = `<button onclick="changeQty('${key}', '${title}', ${price}, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>`;
+      } else {
+        box.innerHTML = `
+          <div class="inline-flex items-center bg-amber-500 text-black font-black rounded-lg overflow-hidden text-xs">
+            <button onclick="changeQty('${key}', '${title}', ${price}, -1)" class="px-2.5 py-1 hover:bg-amber-600 active:scale-95">−</button>
+            <span class="px-2.5 py-1 bg-black text-amber-400">${qty}</span>
+            <button onclick="changeQty('${key}', '${title}', ${price}, 1)" class="px-2.5 py-1 hover:bg-amber-600 active:scale-95">+</button>
+          </div>`;
+      }
+    }
+
+    function changeQty(key, title, price, delta) {
+      if (!cart[key]) {
+        cart[key] = { title: title, price: price, qty: 0 };
+      }
+      cart[key].qty += delta;
+      if (cart[key].qty <= 0) {
+        delete cart[key];
+      }
+      updateButtonUI(key, title, price);
+      updateCartBar();
+    }
+
+    function clearCart() {
+      for (const k in cart) {
+        const item = cart[k];
+        delete cart[k];
+        updateButtonUI(k, item.title, item.price);
+      }
+      updateCartBar();
+    }
+
+    function updateCartBar() {
+      let totalQty = 0;
+      let subtotal = 0;
+      for (const k in cart) {
+        totalQty += cart[k].qty;
+        subtotal += cart[k].qty * cart[k].price;
+      }
+
+      const bar = document.getElementById("cartBar");
+      if (totalQty > 0) {
+        bar.classList.remove("hidden");
+        document.getElementById("cartCountText").innerText = totalQty + (totalQty === 1 ? " Packet Selected" : " Packets Selected");
+        document.getElementById("cartTotalText").innerText = "₹" + subtotal;
+      } else {
+        bar.classList.add("hidden");
+      }
+    }
+
+    function openCheckoutModal() {
+      let subtotal = 0;
+      let summaryHtml = "";
+
+      for (const k in cart) {
+        const item = cart[k];
+        const lineTotal = item.qty * item.price;
+        subtotal += lineTotal;
+        summaryHtml += `<div class="flex justify-between"><span>${item.qty}x ${item.title}</span><span class="font-bold text-white">₹${lineTotal}</span></div>`;
+      }
+
+      if (subtotal === 0) return;
+
+      const deliveryFee = subtotal >= 399 ? 0 : 30;
+      currentGrandTotal = subtotal + deliveryFee;
+
+      document.getElementById("selectedItemsList").innerHTML = summaryHtml;
+      document.getElementById("deliveryFeeText").innerText = deliveryFee === 0 ? "FREE" : "₹" + deliveryFee;
+      document.getElementById("grandTotalText").innerText = "₹" + currentGrandTotal;
+
+      document.getElementById("stepAddress").classList.remove("hidden");
+      document.getElementById("stepPayment").classList.add("hidden");
+      document.getElementById("stepConfirmed").classList.add("hidden");
+      document.getElementById("checkoutModal").classList.remove("hidden");
+    }
+
+    function proceedToPayment(e) {
+      e.preventDefault();
+      currentOrderId = "NP-" + Math.floor(1000 + Math.random() * 9000);
+
+      document.getElementById("orderRefBadge").innerText = "#" + currentOrderId;
+      document.getElementById("noteRefText").innerText = "#" + currentOrderId;
+      document.getElementById("confirmedOrderId").innerText = "#" + currentOrderId;
+      document.getElementById("finalPayAmount").innerText = "₹" + currentGrandTotal;
+
+      const upiUrl = `upi://pay?pa=${encodeURIComponent(MERCHANT_UPI_ID)}&pn=${encodeURIComponent(MERCHANT_NAME)}&am=${currentGrandTotal}&cu=INR&tn=${encodeURIComponent("Order " + currentOrderId)}`;
+      document.getElementById("upiPayLink").href = upiUrl;
+
+      document.getElementById("stepAddress").classList.add("hidden");
+      document.getElementById("stepPayment").classList.remove("hidden");
+
+      logOrderEvent("Address Submitted - Awaiting Payment");
+    }
+
+    function logOrderEvent(statusText) {
+      if (!ADMIN_WEBHOOK_URL || ADMIN_WEBHOOK_URL.includes("PASTE_YOUR")) return;
+
+      let totalQty = 0;
+      const itemList = [];
+      for (const k in cart) {
+        totalQty += cart[k].qty;
+        itemList.push(`${cart[k].qty}x ${cart[k].title}`);
+      }
+
+      const payload = {
+        orderId: currentOrderId,
+        items: itemList.join(", "),
+        totalQty: totalQty,
+        totalAmount: currentGrandTotal,
+        customerName: document.getElementById("custName").value.trim(),
+        customerPhone: document.getElementById("custPhone").value.trim(),
+        pincode: document.getElementById("custPincode").value.trim(),
+        address: document.getElementById("custAddress").value.trim(),
+        status: statusText
+      };
+
+      fetch(ADMIN_WEBHOOK_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      }).catch(() => {});
+    }
+
+    function copyUpiId() {
+      navigator.clipboard.writeText(MERCHANT_UPI_ID);
+      const btn = document.getElementById("copyBtn");
+      btn.innerText = "Copied!";
+      setTimeout(() => { btn.innerText = "Copy UPI"; }, 2000);
+    }
+
+    function confirmPaymentDone() {
+      logOrderEvent("Customer Marked Payment Completed");
+      document.getElementById("stepPayment").classList.add("hidden");
+      document.getElementById("stepConfirmed").classList.remove("hidden");
+    }
+
+    function backToAddress() {
+      document.getElementById("stepPayment").classList.add("hidden");
+      document.getElementById("stepAddress").classList.remove("hidden");
+    }
+
+    function closeModal() {
+      document.getElementById("checkoutModal").classList.add("hidden");
+    }
+
+    function finishAndReset() {
+      clearCart();
+      document.getElementById("deliveryForm").reset();
+      closeModal();
+    }
+  </script>
+</body>
+</html>
