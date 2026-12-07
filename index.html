@@ -12,10 +12,12 @@
 </head>
 <body class="bg-neutral-950 text-white min-h-screen pb-28 flex flex-col items-center select-none">
 
+
   <!-- Top Announcement Strip -->
   <div class="w-full bg-amber-500 text-black text-center text-[11px] font-extrabold py-1.5 px-3 tracking-wide">
     ⚡ SAME-DAY DELIVERY ACROSS BENGALURU • FREE DELIVERY ON ORDERS ABOVE ₹399
   </div>
+
 
   <!-- Header -->
   <header class="text-center mt-5 mb-3 px-4 w-full max-w-4xl">
@@ -26,15 +28,18 @@
     <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-amber-400">NUTS &amp; PEPPER</h1>
     <p class="text-xs sm:text-sm text-neutral-400 mt-1">Small-Batch Slow-Roasted Whole Cashews • Bengaluru</p>
     <div class="mt-2 text-xs text-neutral-300">
-      📞 Support &amp; Corporate Orders: <a href="tel:+917676125219" class="text-amber-400 hover:underline font-bold">+91 7676125219</a>
+      📞 Support &amp; Corporate Orders: <a href="tel:+917676125219" class="text-amber-400 hover:underline font-bold">+91 7676125219</a> • ✉️ <a href="mailto:f4u.foodforyou@gmail.com" class="text-amber-400 hover:underline">f4u.foodforyou@gmail.com</a>
     </div>
   </header>
+
 
   <!-- Main Content Grid -->
   <main class="w-full max-w-4xl px-4 grid grid-cols-1 lg:grid-cols-12 gap-6 mt-3 items-start">
 
+
     <!-- Product Catalog (Left/Center 8 Cols) -->
     <div class="lg:col-span-8 space-y-5">
+
 
       <!-- PACK 1: 55g -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
@@ -82,6 +87,7 @@
         </div>
       </div>
 
+
       <!-- PACK 2: 110g -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
         <div class="p-3.5 flex items-center justify-between border-b border-neutral-800 bg-neutral-900">
@@ -127,6 +133,7 @@
           </div>
         </div>
       </div>
+
 
       <!-- PACK 3: 230g -->
       <div class="border border-neutral-800 bg-neutral-900/90 rounded-2xl overflow-hidden shadow-lg">
@@ -174,33 +181,9 @@
         </div>
       </div>
 
-      <!-- Coming Soon Packs (360g & 650g) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div class="border border-neutral-800/80 bg-neutral-900/40 rounded-2xl p-3.5 flex items-center justify-between">
-          <div class="flex items-center gap-3">
-            <img src="5DC8C6FC-C4C2-40E2-860E-FB7E58F41773.png" alt="360g Pack" class="h-12 w-auto object-contain rounded-lg opacity-80">
-            <div>
-              <span class="text-[10px] text-neutral-400 uppercase font-bold">Next Batch</span>
-              <h3 class="font-bold text-sm text-neutral-300">360g Family Pack</h3>
-              <p class="text-xs text-neutral-500">₹599 (MRP ₹799)</p>
-            </div>
-          </div>
-          <span class="text-[10px] font-bold text-amber-400/80 border border-amber-500/30 px-2.5 py-1 rounded-lg">Coming Soon</span>
-        </div>
-        <div class="border border-neutral-800/80 bg-neutral-900/40 rounded-2xl p-3.5 flex items-center justify-between">
-          <div class="flex items-center gap-3">
-            <img src="899DBE91-1969-46AC-A4B1-A3E77465AA91.png" alt="650g Pack" class="h-12 w-auto object-contain rounded-lg opacity-80">
-            <div>
-              <span class="text-[10px] text-neutral-400 uppercase font-bold">Next Batch</span>
-              <h3 class="font-bold text-sm text-neutral-300">650g Gifting Pack</h3>
-              <p class="text-xs text-neutral-500">₹999 (MRP ₹1399)</p>
-            </div>
-          </div>
-          <span class="text-[10px] font-bold text-amber-400/80 border border-amber-500/30 px-2.5 py-1 rounded-lg">Coming Soon</span>
-        </div>
-      </div>
 
     </div>
+
 
     <!-- Right Sidebar (4 Cols): Delivery Info & Brand Trust -->
     <aside class="lg:col-span-4 space-y-4">
@@ -213,6 +196,7 @@
         </ul>
       </div>
 
+
       <div class="border border-neutral-800 bg-neutral-900/60 p-4 rounded-2xl space-y-2.5">
         <h3 class="text-amber-400 font-bold text-xs tracking-wider uppercase border-b border-neutral-800 pb-2">🌱 Why Nuts &amp; Pepper?</h3>
         <p class="text-xs text-neutral-300">🥛 <strong>Pure Desi Ghee Roasted:</strong> Never fried in palm oil or cheap refined oils.</p>
@@ -221,7 +205,9 @@
       </div>
     </aside>
 
+
   </main>
+
 
   <!-- Sticky Bottom Cart Bar -->
   <div id="cartBar" class="hidden fixed bottom-0 inset-x-0 bg-neutral-900/95 border-t border-amber-500/40 backdrop-blur-md p-3 z-40 shadow-2xl">
@@ -241,9 +227,11 @@
     </div>
   </div>
 
+
   <!-- Checkout, Delivery Address & Online Payment Modal -->
   <div id="checkoutModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex items-end sm:items-center justify-center p-3 z-50 overflow-y-auto">
     <div class="bg-neutral-900 border-2 border-amber-500 rounded-3xl p-5 w-full max-w-md shadow-2xl my-auto">
+
 
       <!-- Step 1: Address & Order Summary -->
       <div id="stepAddress">
@@ -252,7 +240,7 @@
           <button type="button" onclick="closeModal()" class="text-neutral-400 hover:text-white text-xs">✕ Close</button>
         </div>
 
-        <!-- Order Summary Box -->
+
         <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-3 mb-3 text-xs space-y-1">
           <div id="selectedItemsList" class="space-y-1 text-neutral-200 max-h-24 overflow-y-auto"></div>
           <div class="flex justify-between text-neutral-400 pt-1.5 border-t border-neutral-800">
@@ -265,7 +253,7 @@
           </div>
         </div>
 
-        <!-- Customer Address Form -->
+
         <form id="deliveryForm" onsubmit="proceedToPayment(event)" class="space-y-2.5 text-xs">
           <div>
             <label class="block text-neutral-400 mb-1">Full Name *</label>
@@ -286,11 +274,13 @@
             <textarea id="custAddress" required rows="2" placeholder="House/Flat No., Building, Area, Landmark in Bengaluru" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none"></textarea>
           </div>
 
+
           <button type="submit" class="w-full py-3 mt-1 bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold rounded-xl text-sm shadow-md transition">
             Proceed to Online Payment 👉
           </button>
         </form>
       </div>
+
 
       <!-- Step 2: UPI Payment Screen -->
       <div id="stepPayment" class="hidden text-center">
@@ -298,18 +288,19 @@
           ✅ Delivery Details Saved • Order <span id="orderRefBadge">#NP-0000</span>
         </div>
 
+
         <p class="text-xs text-neutral-400 uppercase tracking-widest">Amount Payable</p>
         <p id="finalPayAmount" class="text-3xl font-black text-amber-400 my-2">₹0</p>
         <p class="text-[11px] text-neutral-400 mb-4">Complete UPI payment to confirm same-day dispatch from KG Halli, Bengaluru.</p>
 
-        <!-- Direct UPI Intent Launchers -->
+
         <div class="space-y-2.5">
           <a id="upiPayLink" href="#" onclick="logOrderEvent('Clicked UPI App Pay')" class="block w-full py-3.5 bg-amber-500 hover:bg-amber-400 text-black font-extrabold rounded-xl text-sm shadow-md transition active:scale-95">
             💳 Pay Now via GPay / PhonePe / Paytm
           </a>
         </div>
 
-        <!-- Copy UPI ID Fallback -->
+
         <div class="mt-4 bg-neutral-950 border border-neutral-800 rounded-xl p-3 text-left">
           <p class="text-[10px] text-neutral-400 uppercase font-bold mb-1">Or Pay Directly to UPI ID:</p>
           <div class="flex items-center justify-between gap-2">
@@ -321,14 +312,17 @@
           <p class="text-[10px] text-neutral-500 mt-1">Add Order ID <strong id="noteRefText" class="text-neutral-300">#NP-0000</strong> in payment remarks.</p>
         </div>
 
+
         <button type="button" onclick="confirmPaymentDone()" class="w-full mt-4 py-3 bg-green-600 hover:bg-green-500 text-white font-extrabold rounded-xl text-xs shadow transition">
           ✓ I Have Completed the Payment
         </button>
+
 
         <button type="button" onclick="backToAddress()" class="w-full mt-2 py-1.5 text-neutral-400 text-xs hover:text-white">
           👈 Edit Address
         </button>
       </div>
+
 
       <!-- Step 3: Confirmation Screen -->
       <div id="stepConfirmed" class="hidden text-center py-4">
@@ -343,32 +337,114 @@
         </button>
       </div>
 
+
     </div>
   </div>
 
-  <!-- Footer -->
-  <footer class="text-center text-neutral-500 text-xs mt-12 pt-4 border-t border-neutral-900 w-full max-w-4xl px-4">
-    <p class="font-semibold text-neutral-400">RADIANT ENTERPRISES • KG Halli, Bengaluru – 560045</p>
-    <p class="mt-1">FSSAI Lic. No.: 21226189000932 • GSTIN: 29BQAPP7402C2Z1</p>
+
+  <!-- Legal Policy Modal (For Customer Clarity & Payment Gateway Compliance) -->
+  <div id="policyModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+    <div class="bg-neutral-900 border border-neutral-700 rounded-2xl p-5 w-full max-w-lg max-h-[80vh] overflow-y-auto text-xs text-neutral-300 space-y-3">
+      <div class="flex items-center justify-between border-b border-neutral-800 pb-2">
+        <h3 id="policyTitle" class="text-sm font-black text-amber-400">Policy</h3>
+        <button type="button" onclick="closePolicy()" class="text-neutral-400 hover:text-white font-bold">✕ Close</button>
+      </div>
+      <div id="policyBody" class="space-y-2 leading-relaxed"></div>
+    </div>
+  </div>
+
+
+  <!-- Footer with Mandatory Business & Policy Links -->
+  <footer class="text-center text-neutral-500 text-xs mt-12 pt-5 border-t border-neutral-900 w-full max-w-4xl px-4 space-y-3">
+    <div class="flex flex-wrap justify-center gap-4 text-[11px] text-amber-400/90 font-semibold">
+      <button type="button" onclick="openPolicy('terms')" class="hover:underline">Terms &amp; Conditions</button>
+      <span>•</span>
+      <button type="button" onclick="openPolicy('privacy')" class="hover:underline">Privacy Policy</button>
+      <span>•</span>
+      <button type="button" onclick="openPolicy('refund')" class="hover:underline">Refund &amp; Cancellation Policy</button>
+      <span>•</span>
+      <button type="button" onclick="openPolicy('shipping')" class="hover:underline">Shipping &amp; Delivery Policy</button>
+      <span>•</span>
+      <button type="button" onclick="openPolicy('contact')" class="hover:underline">Contact Us</button>
+    </div>
+    <div>
+      <p class="font-semibold text-neutral-400">RADIANT ENTERPRISES • No. 14, KG Halli, Bengaluru, Karnataka – 560045</p>
+      <p class="mt-1">Phone: +91 7676125219 • Email: f4u.foodforyou@gmail.com</p>
+      <p class="mt-1">FSSAI Lic. No.: 21226189000932 • GSTIN: 29BQAPP7402C2Z1</p>
+    </div>
   </footer>
+
 
   <script>
     const MERCHANT_UPI_ID = "sultan878@icici";
     const MERCHANT_NAME = "RADIANT ENTERPRISES";
     const ADMIN_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycby1r-k9pfPs72pwtfZVX2zPKcU3hJ36jQRcDIruABn6DBSbJ3_faXXgyq8zyscXXsY2/exec";
 
+
     document.getElementById("displayUpiId").innerText = MERCHANT_UPI_ID;
+
+
+    const POLICIES = {
+      terms: {
+        title: "Terms & Conditions — Radiant Enterprises (Nuts & Pepper)",
+        body: `<p>Welcome to <strong>Nuts &amp; Pepper</strong>, operated by <strong>Radiant Enterprises</strong> (KG Halli, Bengaluru – 560045). By placing an order on this website, you agree to these terms.</p>
+               <p>• All prices are listed in Indian Rupees (INR) and are inclusive of applicable taxes.</p>
+               <p>• Product images are for representation; every batch is freshly slow-roasted in pure Desi Ghee and packed under FSSAI Lic. No. 21226189000932.</p>
+               <p>• Orders are confirmed upon successful online payment verification.</p>`
+      },
+      privacy: {
+        title: "Privacy Policy",
+        body: `<p><strong>Radiant Enterprises</strong> respects your privacy. We collect your Name, Phone Number, Pin Code, and Bengaluru Delivery Address solely to process, pack, and deliver your order.</p>
+               <p>• We do not sell, rent, or share your personal details with third-party marketers.</p>
+               <p>• Online payments are processed securely via RBI-authorized payment gateways/UPI.</p>`
+      },
+      refund: {
+        title: "Refund & Cancellation Policy",
+        body: `<p>• <strong>Cancellations:</strong> Orders may be cancelled within 15 minutes of placement (before dispatch) by calling <strong>+91 7676125219</strong> or emailing <strong>f4u.foodforyou@gmail.com</strong>.</p>
+               <p>• <strong>Returns &amp; Refunds:</strong> Because our products are perishable food items, opened pouches cannot be returned. However, if you receive a damaged, tampered, or incorrect item, contact us within 24 hours of delivery with a photo.</p>
+               <p>• <strong>Refund Timeline:</strong> Approved refunds are processed back to your original payment method within <strong>5–7 working days</strong>.</p>`
+      },
+      shipping: {
+        title: "Shipping & Same-Day Delivery Policy",
+        body: `<p>• <strong>Service Area:</strong> We currently deliver across Bengaluru city pin codes (560xxx).</p>
+               <p>• <strong>Delivery Timeline:</strong> Orders placed before 7:00 PM are dispatched for <strong>same-day delivery</strong> (typically within 2–6 hours). Orders after 7:00 PM are delivered the next morning.</p>
+               <p>• <strong>Delivery Charges:</strong> Free delivery on orders of ₹399 and above; ₹30 flat fee on orders below ₹399.</p>`
+      },
+      contact: {
+        title: "Contact Us — Radiant Enterprises",
+        body: `<p><strong>Legal Entity:</strong> Radiant Enterprises (Brand: Nuts &amp; Pepper)</p>
+               <p><strong>Registered Address:</strong> KG Halli, Bengaluru, Karnataka – 560045, India</p>
+               <p><strong>Customer Support Phone / WhatsApp:</strong> +91 7676125219 (9:00 AM – 9:00 PM IST)</p>
+               <p><strong>Email:</strong> f4u.foodforyou@gmail.com</p>`
+      }
+    };
+
+
+    function openPolicy(key) {
+      const p = POLICIES[key];
+      if (!p) return;
+      document.getElementById("policyTitle").innerText = p.title;
+      document.getElementById("policyBody").innerHTML = p.body;
+      document.getElementById("policyModal").classList.remove("hidden");
+    }
+
+
+    function closePolicy() {
+      document.getElementById("policyModal").classList.add("hidden");
+    }
+
 
     const cart = {};
     let currentOrderId = "";
     let currentGrandTotal = 0;
+
 
     function updateButtonUI(key, title, price) {
       const box = document.getElementById("btn-box-" + key);
       if (!box) return;
       const qty = cart[key] ? cart[key].qty : 0;
       if (qty === 0) {
-        box.innerHTML = `<button onclick="changeQty('${key}', '${title}', ${price}, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>`;
+        box.innerHTML = <button onclick="changeQty('${key}', '${title}', ${price}, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>;
       } else {
         box.innerHTML = `
           <div class="inline-flex items-center bg-amber-500 text-black font-black rounded-lg overflow-hidden text-xs">
@@ -378,6 +454,7 @@
           </div>`;
       }
     }
+
 
     function changeQty(key, title, price, delta) {
       if (!cart[key]) {
@@ -391,6 +468,7 @@
       updateCartBar();
     }
 
+
     function clearCart() {
       for (const k in cart) {
         const item = cart[k];
@@ -400,6 +478,7 @@
       updateCartBar();
     }
 
+
     function updateCartBar() {
       let totalQty = 0;
       let subtotal = 0;
@@ -407,6 +486,7 @@
         totalQty += cart[k].qty;
         subtotal += cart[k].qty * cart[k].price;
       }
+
 
       const bar = document.getElementById("cartBar");
       if (totalQty > 0) {
@@ -418,25 +498,31 @@
       }
     }
 
+
     function openCheckoutModal() {
       let subtotal = 0;
       let summaryHtml = "";
+
 
       for (const k in cart) {
         const item = cart[k];
         const lineTotal = item.qty * item.price;
         subtotal += lineTotal;
-        summaryHtml += `<div class="flex justify-between"><span>${item.qty}x ${item.title}</span><span class="font-bold text-white">₹${lineTotal}</span></div>`;
+        summaryHtml += <div class="flex justify-between"><span>${item.qty}x ${item.title}</span><span class="font-bold text-white">₹${lineTotal}</span></div>;
       }
 
+
       if (subtotal === 0) return;
+
 
       const deliveryFee = subtotal >= 399 ? 0 : 30;
       currentGrandTotal = subtotal + deliveryFee;
 
+
       document.getElementById("selectedItemsList").innerHTML = summaryHtml;
       document.getElementById("deliveryFeeText").innerText = deliveryFee === 0 ? "FREE" : "₹" + deliveryFee;
       document.getElementById("grandTotalText").innerText = "₹" + currentGrandTotal;
+
 
       document.getElementById("stepAddress").classList.remove("hidden");
       document.getElementById("stepPayment").classList.add("hidden");
@@ -444,33 +530,41 @@
       document.getElementById("checkoutModal").classList.remove("hidden");
     }
 
+
     function proceedToPayment(e) {
       e.preventDefault();
       currentOrderId = "NP-" + Math.floor(1000 + Math.random() * 9000);
+
 
       document.getElementById("orderRefBadge").innerText = "#" + currentOrderId;
       document.getElementById("noteRefText").innerText = "#" + currentOrderId;
       document.getElementById("confirmedOrderId").innerText = "#" + currentOrderId;
       document.getElementById("finalPayAmount").innerText = "₹" + currentGrandTotal;
 
-      const upiUrl = `upi://pay?pa=${encodeURIComponent(MERCHANT_UPI_ID)}&pn=${encodeURIComponent(MERCHANT_NAME)}&am=${currentGrandTotal}&cu=INR&tn=${encodeURIComponent("Order " + currentOrderId)}`;
+
+      const upiUrl = upi://pay?pa=${encodeURIComponent(MERCHANT_UPI_ID)}&pn=${encodeURIComponent(MERCHANT_NAME)}&am=${currentGrandTotal}&cu=INR&tn=${encodeURIComponent("Order " + currentOrderId)};
       document.getElementById("upiPayLink").href = upiUrl;
+
 
       document.getElementById("stepAddress").classList.add("hidden");
       document.getElementById("stepPayment").classList.remove("hidden");
 
+
       logOrderEvent("Address Submitted - Awaiting Payment");
     }
 
+
     function logOrderEvent(statusText) {
       if (!ADMIN_WEBHOOK_URL || ADMIN_WEBHOOK_URL.includes("PASTE_YOUR")) return;
+
 
       let totalQty = 0;
       const itemList = [];
       for (const k in cart) {
         totalQty += cart[k].qty;
-        itemList.push(`${cart[k].qty}x ${cart[k].title}`);
+        itemList.push(${cart[k].qty}x ${cart[k].title});
       }
+
 
       const payload = {
         orderId: currentOrderId,
@@ -484,6 +578,7 @@
         status: statusText
       };
 
+
       fetch(ADMIN_WEBHOOK_URL, {
         method: "POST",
         mode: "no-cors",
@@ -492,6 +587,7 @@
       }).catch(() => {});
     }
 
+
     function copyUpiId() {
       navigator.clipboard.writeText(MERCHANT_UPI_ID);
       const btn = document.getElementById("copyBtn");
@@ -499,20 +595,24 @@
       setTimeout(() => { btn.innerText = "Copy UPI"; }, 2000);
     }
 
+
     function confirmPaymentDone() {
       logOrderEvent("Customer Marked Payment Completed");
       document.getElementById("stepPayment").classList.add("hidden");
       document.getElementById("stepConfirmed").classList.remove("hidden");
     }
 
+
     function backToAddress() {
       document.getElementById("stepPayment").classList.add("hidden");
       document.getElementById("stepAddress").classList.remove("hidden");
     }
 
+
     function closeModal() {
       document.getElementById("checkoutModal").classList.add("hidden");
     }
+
 
     function finishAndReset() {
       clearCart();
