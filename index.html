@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nuts &amp; Pepper | Gourmet Ghee-Roasted Cashews — Bengaluru</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
   <style>
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -70,13 +71,13 @@
               <button onclick="changeQty('pepper_55g', 'Salted Pepper 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
             </div>
           </div>
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
             <div>
               <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (55g)</p>
               <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Bold Tangy Spice</p>
             </div>
-            <div class="flex items-center gap-2 flex-wrap">
-              <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_U962YmETsBu5sL" async></script></form>
+            <div id="btn-box-periperi_55g">
+              <button onclick="changeQty('periperi_55g', 'Peri-Peri 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
             </div>
           </div>
         </div>
@@ -209,13 +210,13 @@
           Clear
         </button>
         <button type="button" onclick="openCheckoutModal()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold text-xs shadow-md transition">
-          Checkout &amp; Address 👉
+          Checkout &amp; Pay 👉
         </button>
       </div>
     </div>
   </div>
 
-  <!-- Checkout, Delivery Address & Online Payment Modal -->
+  <!-- Checkout, Delivery Address & Razorpay Payment Modal -->
   <div id="checkoutModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex items-end sm:items-center justify-center p-3 z-50 overflow-y-auto">
     <div class="bg-neutral-900 border-2 border-amber-500 rounded-3xl p-5 w-full max-w-md shadow-2xl my-auto">
 
@@ -238,7 +239,7 @@
           </div>
         </div>
 
-        <form id="deliveryForm" onsubmit="proceedToPayment(event)" class="space-y-2.5 text-xs">
+        <form id="deliveryForm" onsubmit="launchRazorpay(event)" class="space-y-2.5 text-xs">
           <div>
             <label class="block text-neutral-400 mb-1">Full Name *</label>
             <input type="text" id="custName" required placeholder="e.g., Rahul Sharma" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
@@ -259,54 +260,19 @@
           </div>
 
           <button type="submit" class="w-full py-3 mt-1 bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold rounded-xl text-sm shadow-md transition">
-            Proceed to Online Payment 👉
+            Pay Online with Razorpay (UPI / QR / Card) 👉
           </button>
         </form>
       </div>
 
-      <!-- Step 2: UPI Payment Screen -->
-      <div id="stepPayment" class="hidden text-center">
-        <div class="bg-green-500/15 border border-green-500/40 text-green-300 text-xs font-bold px-3 py-2 rounded-xl mb-3">
-          ✅ Delivery Details Saved • Order <span id="orderRefBadge">#NP-0000</span>
-        </div>
-
-        <p class="text-xs text-neutral-400 uppercase tracking-widest">Amount Payable</p>
-        <p id="finalPayAmount" class="text-3xl font-black text-amber-400 my-2">₹0</p>
-        <p class="text-[11px] text-neutral-400 mb-4">Complete UPI payment to confirm same-day dispatch from KG Halli, Bengaluru.</p>
-
-        <div class="space-y-2.5">
-          <a id="upiPayLink" href="#" onclick="logOrderEvent('Clicked UPI App Pay')" class="block w-full py-3.5 bg-amber-500 hover:bg-amber-400 text-black font-extrabold rounded-xl text-sm shadow-md transition active:scale-95">
-            💳 Pay Now via GPay / PhonePe / Paytm
-          </a>
-        </div>
-
-        <div class="mt-4 bg-neutral-950 border border-neutral-800 rounded-xl p-3 text-left">
-          <p class="text-[10px] text-neutral-400 uppercase font-bold mb-1">Or Pay Directly to UPI ID:</p>
-          <div class="flex items-center justify-between gap-2">
-            <code id="displayUpiId" class="text-xs text-amber-300 font-bold select-all">sultan878@icici</code>
-            <button type="button" onclick="copyUpiId()" id="copyBtn" class="bg-neutral-800 hover:bg-neutral-700 text-white text-[11px] font-semibold px-2.5 py-1 rounded-lg">
-              Copy UPI
-            </button>
-          </div>
-          <p class="text-[10px] text-neutral-500 mt-1">Add Order ID <strong id="noteRefText" class="text-neutral-300">#NP-0000</strong> in payment remarks.</p>
-        </div>
-
-        <button type="button" onclick="confirmPaymentDone()" class="w-full mt-4 py-3 bg-green-600 hover:bg-green-500 text-white font-extrabold rounded-xl text-xs shadow transition">
-          ✓ I Have Completed the Payment
-        </button>
-
-        <button type="button" onclick="backToAddress()" class="w-full mt-2 py-1.5 text-neutral-400 text-xs hover:text-white">
-          👈 Edit Address
-        </button>
-      </div>
-
-      <!-- Step 3: Confirmation Screen -->
+      <!-- Step 2: Confirmation Screen -->
       <div id="stepConfirmed" class="hidden text-center py-4">
         <div class="text-4xl mb-2">🎉</div>
-        <h3 class="text-lg font-black text-amber-400">Order Received!</h3>
+        <h3 class="text-lg font-black text-amber-400">Payment Successful &amp; Order Confirmed!</h3>
         <p class="text-xs text-neutral-300 mt-1">Order ID: <strong id="confirmedOrderId" class="text-white">#NP-0000</strong></p>
+        <p class="text-[11px] text-green-400 mt-1">Razorpay Ref: <span id="razorpayRefText"></span></p>
         <p class="text-xs text-neutral-400 mt-2 leading-relaxed">
-          Thank you! Once your UPI payment is verified, your fresh <strong>Nuts &amp; Pepper</strong> packs will be dispatched for <strong>same-day delivery</strong> to your Bengaluru address.
+          Thank you! Your fresh <strong>Nuts &amp; Pepper</strong> packs are confirmed and will be dispatched for <strong>same-day delivery</strong> to your Bengaluru address.
         </p>
         <button type="button" onclick="finishAndReset()" class="w-full mt-5 py-3 bg-amber-500 text-black font-extrabold rounded-xl text-xs">
           Done
@@ -348,11 +314,8 @@
   </footer>
 
   <script>
-    var MERCHANT_UPI_ID = "sultan878@icici";
-    var MERCHANT_NAME = "RADIANT ENTERPRISES";
+    var RAZORPAY_KEY_ID = "rzp_live_U96bYNAbjQn7B1";
     var ADMIN_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycby1r-k9pfPs72pwtfZVX2zPKcU3hJ36jQRcDIruABn6DBSbJ3_faXXgyq8zyscXXsY2/exec";
-
-    document.getElementById("displayUpiId").innerText = MERCHANT_UPI_ID;
 
     var POLICIES = {
       terms: {
@@ -464,30 +427,63 @@
       document.getElementById("grandTotalText").innerText = "₹" + currentGrandTotal;
 
       document.getElementById("stepAddress").classList.remove("hidden");
-      document.getElementById("stepPayment").classList.add("hidden");
       document.getElementById("stepConfirmed").classList.add("hidden");
       document.getElementById("checkoutModal").classList.remove("hidden");
     }
 
-    function proceedToPayment(e) {
+    function launchRazorpay(e) {
       e.preventDefault();
       currentOrderId = "NP-" + Math.floor(1000 + Math.random() * 9000);
 
-      document.getElementById("orderRefBadge").innerText = "#" + currentOrderId;
-      document.getElementById("noteRefText").innerText = "#" + currentOrderId;
-      document.getElementById("confirmedOrderId").innerText = "#" + currentOrderId;
-      document.getElementById("finalPayAmount").innerText = "₹" + currentGrandTotal;
+      var custName = document.getElementById("custName").value.trim();
+      var custPhone = document.getElementById("custPhone").value.trim();
+      var custPincode = document.getElementById("custPincode").value.trim();
+      var custAddress = document.getElementById("custAddress").value.trim();
 
-      var upiUrl = "upi://pay?pa=" + encodeURIComponent(MERCHANT_UPI_ID) + "&pn=" + encodeURIComponent(MERCHANT_NAME) + "&am=" + currentGrandTotal + "&cu=INR&tn=" + encodeURIComponent("Order " + currentOrderId);
-      document.getElementById("upiPayLink").href = upiUrl;
+      var itemList = [];
+      for (var k in cart) {
+        itemList.push(cart[k].qty + "x " + cart[k].title);
+      }
 
-      document.getElementById("stepAddress").classList.add("hidden");
-      document.getElementById("stepPayment").classList.remove("hidden");
+      logOrderEvent("Address Submitted - Opened Razorpay", "");
 
-      logOrderEvent("Address Submitted - Awaiting Payment");
+      var options = {
+        key: RAZORPAY_KEY_ID,
+        amount: currentGrandTotal * 100,
+        currency: "INR",
+        name: "Nuts & Pepper (Radiant Enterprises)",
+        description: "Order #" + currentOrderId + " • " + itemList.join(", "),
+        prefill: {
+          name: custName,
+          contact: "+91" + custPhone
+        },
+        notes: {
+          order_id: currentOrderId,
+          items: itemList.join(", "),
+          pincode: custPincode,
+          address: custAddress
+        },
+        theme: {
+          color: "#F59E0B"
+        },
+        handler: function (response) {
+          var payId = response.razorpay_payment_id || "";
+          logOrderEvent("PAID via Razorpay (" + payId + ")", payId);
+          document.getElementById("confirmedOrderId").innerText = "#" + currentOrderId;
+          document.getElementById("razorpayRefText").innerText = payId;
+          document.getElementById("stepAddress").classList.add("hidden");
+          document.getElementById("stepConfirmed").classList.remove("hidden");
+        }
+      };
+
+      var rzp = new Razorpay(options);
+      rzp.on("payment.failed", function () {
+        logOrderEvent("Razorpay Payment Failed", "");
+      });
+      rzp.open();
     }
 
-    function logOrderEvent(statusText) {
+    function logOrderEvent(statusText, paymentId) {
       if (!ADMIN_WEBHOOK_URL || ADMIN_WEBHOOK_URL.indexOf("PASTE_YOUR") !== -1) return;
 
       var totalQty = 0;
@@ -506,7 +502,8 @@
         customerPhone: document.getElementById("custPhone").value.trim(),
         pincode: document.getElementById("custPincode").value.trim(),
         address: document.getElementById("custAddress").value.trim(),
-        status: statusText
+        status: statusText,
+        paymentId: paymentId || ""
       };
 
       fetch(ADMIN_WEBHOOK_URL, {
@@ -515,24 +512,6 @@
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload)
       }).catch(function() {});
-    }
-
-    function copyUpiId() {
-      navigator.clipboard.writeText(MERCHANT_UPI_ID);
-      var btn = document.getElementById("copyBtn");
-      btn.innerText = "Copied!";
-      setTimeout(function() { btn.innerText = "Copy UPI"; }, 2000);
-    }
-
-    function confirmPaymentDone() {
-      logOrderEvent("Customer Marked Payment Completed");
-      document.getElementById("stepPayment").classList.add("hidden");
-      document.getElementById("stepConfirmed").classList.remove("hidden");
-    }
-
-    function backToAddress() {
-      document.getElementById("stepPayment").classList.add("hidden");
-      document.getElementById("stepAddress").classList.remove("hidden");
     }
 
     function closeModal() {
