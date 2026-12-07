@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nuts & Pepper | Gourmet Ghee-Roasted Cashews — Bengaluru</title>
+  <title>Nuts &amp; Pepper | Gourmet Ghee-Roasted Cashews — Bengaluru</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     .no-scrollbar::-webkit-scrollbar { display: none; }
@@ -75,13 +75,17 @@
               <button onclick="changeQty('pepper_55g', 'Salted Pepper 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
             </div>
           </div>
-          <div class="flex items-center justify-between bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-neutral-950 border border-neutral-800 rounded-xl px-3 py-2.5">
             <div>
               <p class="text-xs font-bold text-white">🌶️ Peri-Peri Spicy (55g)</p>
               <p class="text-[10px] text-neutral-400">Pure Desi Ghee • Bold Tangy Spice</p>
             </div>
-            <div id="btn-box-periperi_55g">
-              <button onclick="changeQty('periperi_55g', 'Peri-Peri 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+            <div class="flex items-center gap-2 flex-wrap">
+              <div id="btn-box-periperi_55g">
+                <button onclick="changeQty('periperi_55g', 'Peri-Peri 55g', 99, 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>
+              </div>
+              <!-- Razorpay Live Buy Now Button -->
+              <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_U962YmETsBu5sL" async></script></form>
             </div>
           </div>
         </div>
