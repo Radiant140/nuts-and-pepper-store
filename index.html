@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nuts &amp; Pepper | Gourmet Ghee-Roasted Cashews — Bengaluru</title>
+  
+  <!-- Website Favicon / Search Bar Tab Logo -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
   <style>
@@ -33,7 +38,6 @@
 
   <!-- Main Content Grid -->
   <main class="w-full max-w-4xl px-4 grid grid-cols-1 lg:grid-cols-12 gap-6 mt-3 items-start">
-
     <!-- Product Catalog (Left/Center 8 Cols) -->
     <div class="lg:col-span-8 space-y-5">
 
@@ -312,11 +316,10 @@
           </div>
         </div>
         <p class="text-[10px] text-neutral-400 text-center italic pt-1">
-          *Uncompromised quality W320 grade cashews at direct prices.
+          \*Uncompromised quality W320 grade cashews at direct prices.
         </p>
       </div>
     </aside>
-
   </main>
 
   <!-- Sticky Bottom Cart Bar -->
@@ -340,14 +343,12 @@
   <!-- Checkout, Delivery Address & Razorpay Payment Modal -->
   <div id="checkoutModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex items-end sm:items-center justify-center p-3 z-50 overflow-y-auto">
     <div class="bg-neutral-900 border-2 border-amber-500 rounded-3xl p-5 w-full max-w-md shadow-2xl my-auto">
-
       <!-- Step 1: Address & Order Summary -->
       <div id="stepAddress">
         <div class="flex items-center justify-between border-b border-neutral-800 pb-2.5 mb-3">
           <h3 class="text-base font-black text-amber-400">📍 Delivery Details</h3>
           <button type="button" onclick="closeModal()" class="text-neutral-400 hover:text-white text-xs">✕ Close</button>
         </div>
-
         <div class="bg-neutral-950 border border-neutral-800 rounded-xl p-3 mb-3 text-xs space-y-1">
           <div id="selectedItemsList" class="space-y-1 text-neutral-200 max-h-24 overflow-y-auto"></div>
           <div class="flex justify-between text-neutral-400 pt-1.5 border-t border-neutral-800">
@@ -359,27 +360,25 @@
             <span id="grandTotalText">₹0</span>
           </div>
         </div>
-
         <form id="deliveryForm" onsubmit="launchRazorpay(event)" class="space-y-2.5 text-xs">
           <div>
-            <label class="block text-neutral-400 mb-1">Full Name *</label>
+            <label class="block text-neutral-400 mb-1">Full Name \*</label>
             <input type="text" id="custName" required placeholder="e.g., Rahul Sharma" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
           </div>
           <div class="grid grid-cols-2 gap-2">
             <div>
-              <label class="block text-neutral-400 mb-1">Mobile Number *</label>
+              <label class="block text-neutral-400 mb-1">Mobile Number \*</label>
               <input type="tel" id="custPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
             </div>
             <div>
-              <label class="block text-neutral-400 mb-1">Bengaluru Pin Code *</label>
+              <label class="block text-neutral-400 mb-1">Bengaluru Pin Code \*</label>
               <input type="tel" id="custPincode" required pattern="560[0-9]{3}" maxlength="6" placeholder="560045" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none">
             </div>
           </div>
           <div>
-            <label class="block text-neutral-400 mb-1">Complete Delivery Address (Flat / Street / Landmark) *</label>
+            <label class="block text-neutral-400 mb-1">Complete Delivery Address (Flat / Street / Landmark) \*</label>
             <textarea id="custAddress" required rows="2" placeholder="House/Flat No., Building, Area, Landmark in Bengaluru" class="w-full bg-neutral-950 border border-neutral-800 focus:border-amber-500 rounded-xl px-3 py-2 text-white outline-none"></textarea>
           </div>
-
           <button type="submit" class="w-full py-3 mt-1 bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-extrabold rounded-xl text-sm shadow-md transition">
             Pay Online with Razorpay (UPI / QR / Card) 👉
           </button>
@@ -399,7 +398,6 @@
           Done
         </button>
       </div>
-
     </div>
   </div>
 
@@ -437,7 +435,6 @@
   <script>
     var RAZORPAY_KEY_ID = "rzp_live_U96bYNAbjQn7B1";
     var ADMIN_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycby1r-k9pfPs72pwtfZVX2zPKcU3hJ36jQRcDIruABn6DBSbJ3_faXXgyq8zyscXXsY2/exec";
-
     var POLICIES = {
       terms: {
         title: "Terms & Conditions — Radiant Enterprises (Nuts & Pepper)",
@@ -482,9 +479,9 @@
       if (!box) return;
       var qty = cart[key] ? cart[key].qty : 0;
       if (qty === 0) {
-        box.innerHTML = '<button onclick="changeQty(\'' + key + '\', \'' + title + '\', ' + price + ', 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>';
+        box.innerHTML = '<button onclick="changeQty(\\'' + key + '\\', \\'' + title + '\\', ' + price + ', 1)" class="bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-1.5 rounded-lg transition">+ Add</button>';
       } else {
-        box.innerHTML = '<div class="inline-flex items-center bg-amber-500 text-black font-black rounded-lg overflow-hidden text-xs"><button onclick="changeQty(\'' + key + '\', \'' + title + '\', ' + price + ', -1)" class="px-2.5 py-1 hover:bg-amber-600 active:scale-95">−</button><span class="px-2.5 py-1 bg-black text-amber-400">' + qty + '</span><button onclick="changeQty(\'' + key + '\', \'' + title + '\', ' + price + ', 1)" class="px-2.5 py-1 hover:bg-amber-600 active:scale-95">+</button></div>';
+        box.innerHTML = '<div class="inline-flex items-center bg-amber-500 text-black font-black rounded-lg overflow-hidden text-xs"><button onclick="changeQty(\\'' + key + '\\', \\'' + title + '\\', ' + price + ', -1)" class="px-2.5 py-1 hover:bg-amber-600 active:scale-95">−</button><span class="px-2.5 py-1 bg-black text-amber-400">' + qty + '</span><button onclick="changeQty(\\'' + key + '\\', \\'' + title + '\\', ' + price + ', 1)" class="px-2.5 py-1 hover:bg-amber-600 active:scale-95">+</button></div>';
       }
     }
 
@@ -514,9 +511,8 @@
       var subtotal = 0;
       for (var k in cart) {
         totalQty += cart[k].qty;
-        subtotal += cart[k].qty * cart[k].price;
+        subtotal += cart[k].qty \* cart[k].price;
       }
-
       var bar = document.getElementById("cartBar");
       if (totalQty > 0) {
         bar.classList.remove("hidden");
@@ -530,23 +526,18 @@
     function openCheckoutModal() {
       var subtotal = 0;
       var summaryHtml = "";
-
       for (var k in cart) {
         var item = cart[k];
-        var lineTotal = item.qty * item.price;
+        var lineTotal = item.qty \* item.price;
         subtotal += lineTotal;
         summaryHtml += '<div class="flex justify-between"><span>' + item.qty + 'x ' + item.title + '</span><span class="font-bold text-white">₹' + lineTotal + '</span></div>';
       }
-
       if (subtotal === 0) return;
-
       var deliveryFee = subtotal >= 399 ? 0 : 30;
       currentGrandTotal = subtotal + deliveryFee;
-
       document.getElementById("selectedItemsList").innerHTML = summaryHtml;
       document.getElementById("deliveryFeeText").innerText = deliveryFee === 0 ? "FREE" : "₹" + deliveryFee;
       document.getElementById("grandTotalText").innerText = "₹" + currentGrandTotal;
-
       document.getElementById("stepAddress").classList.remove("hidden");
       document.getElementById("stepConfirmed").classList.add("hidden");
       document.getElementById("checkoutModal").classList.remove("hidden");
@@ -554,23 +545,19 @@
 
     function launchRazorpay(e) {
       e.preventDefault();
-      currentOrderId = "NP-" + Math.floor(1000 + Math.random() * 9000);
-
+      currentOrderId = "NP-" + Math.floor(1000 + Math.random() \* 9000);
       var custName = document.getElementById("custName").value.trim();
       var custPhone = document.getElementById("custPhone").value.trim();
       var custPincode = document.getElementById("custPincode").value.trim();
       var custAddress = document.getElementById("custAddress").value.trim();
-
       var itemList = [];
       for (var k in cart) {
         itemList.push(cart[k].qty + "x " + cart[k].title);
       }
-
       logOrderEvent("Address Submitted - Opened Razorpay", "");
-
       var options = {
         key: RAZORPAY_KEY_ID,
-        amount: currentGrandTotal * 100,
+        amount: currentGrandTotal \* 100,
         currency: "INR",
         name: "Nuts & Pepper (Radiant Enterprises)",
         description: "Order #" + currentOrderId + " • " + itemList.join(", "),
@@ -596,7 +583,6 @@
           document.getElementById("stepConfirmed").classList.remove("hidden");
         }
       };
-
       var rzp = new Razorpay(options);
       rzp.on("payment.failed", function () {
         logOrderEvent("Razorpay Payment Failed", "");
@@ -606,14 +592,12 @@
 
     function logOrderEvent(statusText, paymentId) {
       if (!ADMIN_WEBHOOK_URL || ADMIN_WEBHOOK_URL.indexOf("PASTE_YOUR") !== -1) return;
-
       var totalQty = 0;
       var itemList = [];
       for (var k in cart) {
         totalQty += cart[k].qty;
         itemList.push(cart[k].qty + "x " + cart[k].title);
       }
-
       var payload = {
         orderId: currentOrderId,
         items: itemList.join(", "),
@@ -626,7 +610,6 @@
         status: statusText,
         paymentId: paymentId || ""
       };
-
       fetch(ADMIN_WEBHOOK_URL, {
         method: "POST",
         mode: "no-cors",
